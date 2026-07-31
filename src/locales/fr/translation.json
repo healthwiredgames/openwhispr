@@ -1429,7 +1429,9 @@
         "couldNotOpenTitle": "Impossible d'ouvrir la facturation",
         "manageBilling": "Gérer la facturation",
         "opening": "Ouverture...",
-        "updatePaymentMethod": "Mettre à jour le moyen de paiement"
+        "updatePaymentMethod": "Mettre à jour le moyen de paiement",
+        "contactOwnerTitle": "Contactez le propriétaire de l'espace de travail",
+        "contactOwnerDescription": "Seul le propriétaire de l'espace de travail peut modifier sa facturation."
       },
       "checkout": {
         "couldNotOpenDescription": "Nous avons eu un problème pour ouvrir la page de paiement. Veuillez réessayer.",
@@ -1592,6 +1594,10 @@
         "successDescription": "Votre compte et toutes les données ont été supprimés. L'application va maintenant se recharger.",
         "failedTitle": "Échec de la suppression",
         "failedDescription": "Une erreur s'est produite lors de la suppression de votre compte. Vos données locales ont peut-être été partiellement supprimées. Veuillez réessayer."
+      },
+      "planUnavailable": {
+        "title": "Forfait indisponible",
+        "description": "Nous n'avons pas pu charger votre forfait pour le moment. Votre accès reste inchangé."
       }
     },
     "agentConfig": {

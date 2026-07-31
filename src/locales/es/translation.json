@@ -1199,7 +1199,9 @@
         "couldNotOpenTitle": "No se pudo abrir facturación",
         "manageBilling": "Administrar facturación",
         "opening": "Abriendo...",
-        "updatePaymentMethod": "Actualizar método de pago"
+        "updatePaymentMethod": "Actualizar método de pago",
+        "contactOwnerTitle": "Contacta al propietario del espacio de trabajo",
+        "contactOwnerDescription": "Solo el propietario del espacio de trabajo puede actualizar su facturación."
       },
       "checkout": {
         "couldNotOpenDescription": "Tuvimos problemas al abrir la página de pago. Inténtalo de nuevo.",
@@ -1362,6 +1364,10 @@
         "successDescription": "Tu cuenta y todos los datos han sido eliminados. La aplicación se recargará ahora.",
         "failedTitle": "Error al eliminar",
         "failedDescription": "Algo salió mal al eliminar tu cuenta. Es posible que tus datos locales se hayan eliminado parcialmente. Inténtalo de nuevo."
+      },
+      "planUnavailable": {
+        "title": "Plan no disponible",
+        "description": "No pudimos cargar tu plan ahora mismo. Tu acceso no ha cambiado."
       }
     },
     "agentConfig": {

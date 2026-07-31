@@ -1151,7 +1151,9 @@
         "couldNotOpenTitle": "Impossibile aprire la fatturazione",
         "manageBilling": "Gestisci fatturazione",
         "opening": "Apertura...",
-        "updatePaymentMethod": "Aggiorna metodo di pagamento"
+        "updatePaymentMethod": "Aggiorna metodo di pagamento",
+        "contactOwnerTitle": "Contatta il proprietario dell'area di lavoro",
+        "contactOwnerDescription": "Solo il proprietario dell'area di lavoro può aggiornarne la fatturazione."
       },
       "checkout": {
         "couldNotOpenDescription": "Si è verificato un problema nell'apertura della pagina di pagamento. Riprova.",
@@ -1314,6 +1316,10 @@
         "successDescription": "Il tuo account e tutti i dati sono stati eliminati. L'app si ricaricherà ora.",
         "failedTitle": "Eliminazione fallita",
         "failedDescription": "Qualcosa è andato storto durante l'eliminazione del tuo account. I tuoi dati locali potrebbero essere stati parzialmente rimossi. Riprova."
+      },
+      "planUnavailable": {
+        "title": "Piano non disponibile",
+        "description": "Non siamo riusciti a caricare il tuo piano. Il tuo accesso resta invariato."
       }
     },
     "agentConfig": {
